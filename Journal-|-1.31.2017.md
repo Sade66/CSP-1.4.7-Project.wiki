@@ -68,3 +68,7 @@ I have chosen to go with **Client #1**.
 
 # Problems
 1. Figuring out how to cover an image with a semi-transparent rectangle. I have been able to paste a semi-transparent rectangle but cannot see the image behind it, only white.
+
+
+# Solutions
+1. None
