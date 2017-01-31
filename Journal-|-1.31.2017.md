@@ -27,12 +27,16 @@ Allow many manipulations such as:
 * Ability to swirl image
 * Recolor an image
 * Put text onto image
-* Place image B onto image A via coordinates
+* Place image B onto image A
 * Many frame options
  * Geometric shapes
  * Colors
  * Images
  * Etc.
-* Ability to draw on image
+* Ability to draw on image (?)
 * Collage feature with color and width choices
 * Ability to reshape an image into another shape such as a square, circle, or triangle
+
+
+# Choice
+I have chosen to go with **Client #1**.
