@@ -15,5 +15,5 @@ Allow different frame types such as:
 * Colored frame slightly transparent
 * Standard picture frame
 * Shape frame
-* Frame made out of another abstract image of the client's choice
+* Frame made out of another abstract image of the client's choice  
 Also add support for overlaying another image such as a family monogram onto the image.
