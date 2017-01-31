@@ -60,4 +60,7 @@ I have chosen to go with **Client #1**.
 * Added filter feature
 
 **What Works:**
-* 
+* Makes new copy of each image in folder titled "Filtered Images"
+
+**What Needs Fixed:**
+* Does not recolor (filter) image
