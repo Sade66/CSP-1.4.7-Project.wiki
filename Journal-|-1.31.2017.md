@@ -44,7 +44,7 @@ I have chosen to go with **Client #1**.
 
 # Changelog
 
-### File "147 Base"
+### File "147 Base.py"
 * Imported libraries
 * Added support to get files from working directory
 * Added support for framing images
@@ -56,7 +56,7 @@ I have chosen to go with **Client #1**.
 * Frames are uneven
 
 
-### File "147 1"
+### File "147 1.py"
 * Added filter feature
 
 **What Works:**
