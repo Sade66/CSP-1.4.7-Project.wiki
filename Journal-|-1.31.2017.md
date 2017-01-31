@@ -16,4 +16,23 @@ Allow different frame types such as:
 * Standard picture frame
 * Shape frame
 * Frame made out of another abstract image of the client's choice  
+
 Also add support for overlaying another image such as a family monogram onto the image.
+
+### Client #3 (A Product)
+Take an image of the product and allow it to be pasted onto the image in different locations and different sizes. Then, allow text to be put onto the image. Lastly, paste the company logo near the bottom.
+
+### Client #4 (A Developer)
+Allow many manipulations such as:
+* Ability to swirl image
+* Recolor an image
+* Put text onto image
+* Place image B onto image A via coordinates
+* Many frame options
+ * Geometric shapes
+ * Colors
+ * Images
+ * Etc.
+* Ability to draw on image
+* Collage feature with color and width choices
+* Ability to reshape an image into another shape such as a square, circle, or triangle
