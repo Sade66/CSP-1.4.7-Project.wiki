@@ -40,3 +40,24 @@ Allow many manipulations such as:
 
 # Choice
 I have chosen to go with **Client #1**.
+
+
+# Changelog
+
+### File "147 Base"
+* Imported libraries
+* Added support to get files from working directory
+* Added support for framing images
+
+**What Works:**
+* Framing images works
+
+**What Needs Fixed:**
+* Frames are uneven
+
+
+### File "147 1"
+* Added filter feature
+
+**What Works:**
+* 
