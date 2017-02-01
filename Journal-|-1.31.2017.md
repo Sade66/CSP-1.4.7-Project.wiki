@@ -66,6 +66,17 @@ I have chosen to go with **Client #1**.
 **What Needs Fixed:**
 * Does not recolor (filter) image
 
+
+### File "147 2.py"
+* Renamed "filter" to "tint"
+* New commands are `tint_image(image, r,g,b)` and `tint_all_images(r,g,b)`
+
+**What Works:**
+* Adds tint of red, green, and blue values specified
+
+**What Needs Fixed:**
+* Frames are still uneven
+
 ****
 
 # Problems
@@ -98,3 +109,10 @@ def tint_image(image, r,g,b):
     print 'Image',image,'has been tinted.'
     return image
 ```
+
+****
+
+# That's it!
+That's all for today! Tomorrow I plan to even out the frames, add support for pasting logos onto images, and start on a text overlay feature to send memorable messages to supporters. Another idea I had was to add a blur feature to blur out the image some for text-based images. I also want to add support to add multiple effects at once.
+
+_That's all for tonight!_ (8:22 pm)
