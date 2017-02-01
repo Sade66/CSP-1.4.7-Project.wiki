@@ -1,7 +1,7 @@
 # Today's Ideas ✏️  
 * Add more features:
  * Text Overlay
- * Blur
+ * Blur ✔️ 
  * Option to paste logo onto image
  * Reshape Image
 * Fix Frame
@@ -14,27 +14,13 @@
 # Changelog 📓 
 
 ### File "147 3.py"  
-*  
+* Added `blur(image, radius)` and `blur_all_images(radius)`, which allows the user to blur and image where the radius is how much the image is blurred
 **What Works:**  
-* 
+* The blur functions
 **What Needs Fixed:**  
-*  
-
-### File "147 1.py"  
-* Added filter feature  
-**What Works:**  
-* Makes new copy of each image in folder titled "Filtered Images"  
-**What Needs Fixed:**  
-* Does not recolor (filter) image  
-
-### File "147 2.py"  
-* Renamed "filter" to "tint"  
-* New commands are `tint_image(image, r,g,b)` and `tint_all_images(r,g,b)`  
-**What Works:**  
-* Adds tint of red, green, and blue values specified  
-**What Needs Fixed:**  
-* Frames are still uneven  
-
+* Nothing 😄 
+**COMMENTS:**
+* I think this project is transforming from client 1 into client 4. It can still be used for the cause but has started to develop into a full-fledged image editing program.
 ****
 
 # Problems
