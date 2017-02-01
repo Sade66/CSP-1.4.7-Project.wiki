@@ -1,11 +1,11 @@
-# Brainstorm
+# Brainstorm 🤔 
 * Draw over image with semi-transparent color (filter)
 * Frame images with another image
 * Collage maker
 * Place movement logo onto another image in the corner
   
 
-# Proposals
+# Proposals 📎 
 ### Client #1 (A Cause)
 Suggest colors that support the cause. Use these colors to make a frame around each image. Then, once framed, add a color filter to the images using another color of the cause. Finally, paste the logo into the bottom right corner of the image. Also add the possibility to put a few words on the image. Possibly add the functionality to change the shape of the image before applying other edits.
 
@@ -37,45 +37,36 @@ Allow many manipulations such as:
 * Collage feature with color and width choices
 * Ability to reshape an image into another shape such as a square, circle, or triangle
 
-
-# Choice
+# Choice 🎉 
 I have chosen to go with **Client #1**.
 
 ****
 
-# Changelog
+# Changelog 📓 
 
-### File "147 Base.py"
-* Imported libraries
-* Added support to get files from working directory
-* Added support for framing images
+### File "147 Base.py"  
+* Imported libraries  
+* Added support to get files from working directory  
+* Added support for framing images  
+**What Works:**  
+* Framing images works  
+**What Needs Fixed:**  
+* Frames are uneven  
 
-**What Works:**
-* Framing images works
+### File "147 1.py"  
+* Added filter feature  
+**What Works:**  
+* Makes new copy of each image in folder titled "Filtered Images"  
+**What Needs Fixed:**  
+* Does not recolor (filter) image  
 
-**What Needs Fixed:**
-* Frames are uneven
-
-
-### File "147 1.py"
-* Added filter feature
-
-**What Works:**
-* Makes new copy of each image in folder titled "Filtered Images"
-
-**What Needs Fixed:**
-* Does not recolor (filter) image
-
-
-### File "147 2.py"
-* Renamed "filter" to "tint"
-* New commands are `tint_image(image, r,g,b)` and `tint_all_images(r,g,b)`
-
-**What Works:**
-* Adds tint of red, green, and blue values specified
-
-**What Needs Fixed:**
-* Frames are still uneven
+### File "147 2.py"  
+* Renamed "filter" to "tint"  
+* New commands are `tint_image(image, r,g,b)` and `tint_all_images(r,g,b)`  
+**What Works:**  
+* Adds tint of red, green, and blue values specified  
+**What Needs Fixed:**  
+* Frames are still uneven  
 
 ****
 
@@ -84,9 +75,9 @@ I have chosen to go with **Client #1**.
 
 
 # Solutions
-1. Problem solved! :)  
-**How I fixed it:**  
-* Changed:  
+1. Problem solved! 🥇 😄  
+**How I fixed it:**
+***Changed:***  
 ```python
 def tint_image(image, r,g,b):
     width, height = image.size
@@ -99,8 +90,7 @@ def tint_image(image, r,g,b):
     print 'Image',image,'has been tinted.'
     return result
 ```
-
-* To:  
+***To:***  
 ```python
 def tint_image(image, r,g,b):
     result = PIL.Image.new('RGBA', image.size, (r,g,b,105))
@@ -115,4 +105,4 @@ def tint_image(image, r,g,b):
 # That's it!
 That's all for today! Tomorrow I plan to even out the frames, add support for pasting logos onto images, and start on a text overlay feature to send memorable messages to supporters. Another idea I had was to add a blur feature to blur out the image some for text-based images. I also want to add support to add multiple effects at once.
 
-_That's all for tonight!_ (8:22 pm)
+_That's all for today!_ (Jan. 31 2017 - 8:22 pm) 👋 🌙 
