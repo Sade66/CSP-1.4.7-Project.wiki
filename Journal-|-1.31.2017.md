@@ -71,4 +71,27 @@ I have chosen to go with **Client #1**.
 
 
 # Solutions
-1. None
+1. Problem solved! :)
+ **How I fixed it:**
+ * Changed:  
+```python
+def tint_image(image, r,g,b):
+    width, height = image.size
+    tint = PIL.Image.new('RGBA', (width, height), (0,0,0,0))
+    drawing_layer = PIL.ImageDraw.Draw(tint)
+    drawing_layer.rectangle([(0,0), image.size], fill=(127,0,127,255))
+    result = PIL.Image.new('RGBA', image.size, (r,g,b,90))
+    image.paste(result,(0,0))
+    print 'Tinting Image...'
+    print 'Image',image,'has been tinted.'
+    return result```
+
+ * To:  
+
+```python
+def tint_image(image, r,g,b):
+    result = PIL.Image.new('RGBA', image.size, (r,g,b,105))
+    image.paste(result,(0,0),result)
+    print 'Tinting Image...'
+    print 'Image',image,'has been tinted.'
+    return image```
