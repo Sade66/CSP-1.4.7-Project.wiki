@@ -76,8 +76,9 @@ I have chosen to go with **Client #1**.
 
 # Solutions
 1. Problem solved! 🥇 😄  
-**How I fixed it:**
-***Changed:***  
+**How I fixed it:** 
+ 
++ Changed:  
 ```python
 def tint_image(image, r,g,b):
     width, height = image.size
@@ -90,7 +91,7 @@ def tint_image(image, r,g,b):
     print 'Image',image,'has been tinted.'
     return result
 ```
-***To:***  
++ To:  
 ```python
 def tint_image(image, r,g,b):
     result = PIL.Image.new('RGBA', image.size, (r,g,b,105))
