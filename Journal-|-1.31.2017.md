@@ -84,7 +84,8 @@ def tint_image(image, r,g,b):
     image.paste(result,(0,0))
     print 'Tinting Image...'
     print 'Image',image,'has been tinted.'
-    return result```
+    return result
+```
 
  * To:  
 
@@ -94,4 +95,5 @@ def tint_image(image, r,g,b):
     image.paste(result,(0,0),result)
     print 'Tinting Image...'
     print 'Image',image,'has been tinted.'
-    return image```
+    return image
+```
