@@ -14,11 +14,12 @@
 # Changelog 📓 
 
 ### File "147 3.py"  
-* Added `blur(image, radius)` and `blur_all_images(radius)`, which allows the user to blur and image where the radius is how much the image is blurred
+* Added `blur(image, radius)` and `blur_all_images(radius)`, which allows the user to blur and image where the radius is how much the image is blurred  
 **What Works:**  
-* The blur functions
+* The blur functions  
 **What Needs Fixed:**  
 * Nothing 😄   
+
 **COMMENTS:**  
 * I think this project is transforming from client 1 into client 4. It can still be used for the cause but has started to develop into a full-fledged image editing program.  
 ****
