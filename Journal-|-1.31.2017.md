@@ -71,7 +71,7 @@ I have chosen to go with **Client #1**.
 
 
 # Solutions
-1. Problem solved! :)
+1. Problem solved! :)  
  **How I fixed it:**  
  * Changed:  
 ```python
