@@ -41,6 +41,7 @@ Allow many manipulations such as:
 # Choice
 I have chosen to go with **Client #1**.
 
+****
 
 # Changelog
 
@@ -65,6 +66,7 @@ I have chosen to go with **Client #1**.
 **What Needs Fixed:**
 * Does not recolor (filter) image
 
+****
 
 # Problems
 1. Figuring out how to cover an image with a semi-transparent rectangle. I have been able to paste a semi-transparent rectangle but cannot see the image behind it, only white.
@@ -72,8 +74,8 @@ I have chosen to go with **Client #1**.
 
 # Solutions
 1. Problem solved! :)  
- **How I fixed it:**  
- * Changed:  
+**How I fixed it:**  
+* Changed:  
 ```python
 def tint_image(image, r,g,b):
     width, height = image.size
@@ -87,8 +89,7 @@ def tint_image(image, r,g,b):
     return result
 ```
 
- * To:  
-
+* To:  
 ```python
 def tint_image(image, r,g,b):
     result = PIL.Image.new('RGBA', image.size, (r,g,b,105))
