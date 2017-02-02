@@ -3,6 +3,8 @@
  * Text Overlay
  * Option to paste logo onto image
  * Reshape Image
+ * Swirl an image
+ * 
 * Start full documentation on GitHub of how to use program (With Examples)
 
 
