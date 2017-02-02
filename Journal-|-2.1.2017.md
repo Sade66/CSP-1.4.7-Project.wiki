@@ -5,7 +5,7 @@
  * Option to paste logo onto image
  * Reshape Image
 * Fix Frame
- * Make frames even on every side
+ * Make frames even on every side ✔️ 
 * Start full documentation on GitHub of how to use program (With Examples)
 * **FUTURE IDEA:** Add GUI and make more user-friendly
 
@@ -34,6 +34,6 @@
 ****
 
 # That's it!
+Today was a lazy day. 😴 Tomorrow should be much more productive. I do plan to combine clients 1 and 4 or possibly move to 4 altogether. Thanks for following my project!
 
-
-_That's all for today!_ (Date - Time) 👋 🌙 
+_That's all for today!_ (Feb. 1 2017 - 11:45pm) 👋 🌙 
