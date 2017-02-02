@@ -22,14 +22,6 @@
 
 **COMMENTS:**  
 * I think this project is transforming from client 1 into client 4. It can still be used for the cause but has started to develop into a full-fledged image editing program.
-****
-
-# Problems
-1.
-
-
-# Solutions
-1.
 
 ****
 
