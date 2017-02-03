@@ -26,9 +26,10 @@
 
 # Problems
 1. I have figured out how to put text onto an image but I am having trouble doing so with a transparent background.
+2. Long strings of text go off of the image rather than to a new line.
 
 # Solutions
-1. Problem solved! 🥇 😄  
+1. Adding the mask value to the return.
 
 ****
 
