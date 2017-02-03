@@ -24,6 +24,14 @@
 
 ****
 
+# Problems
+1. I have figured out how to put text onto an image but I am having trouble doing so with a transparent background.
+
+# Solutions
+1. Problem solved! 🥇 😄  
+
+****
+
 # That's it!
 
 
