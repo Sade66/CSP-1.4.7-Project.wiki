@@ -1,10 +1,9 @@
 # Today's Plans ✏️  
 * Add more features:
- * Text Overlay
+ * Text Overlay ✔️ 
  * Option to paste logo onto image
  * Reshape Image
  * Swirl an image
- * 
 * Start full documentation on GitHub of how to use program (With Examples)
 
 
@@ -37,6 +36,6 @@
 ****
 
 # That's it!
+Tomorrow my main goal will be to add the other features I have planned above. I hope to buff the bugs out over the weekend. Once all that it done I figure out how to allow multiple actions to be done to an image at once efficiently. Monday's goal is a completed program *with* documentation and all word document questions answered.
 
-
-_That's all for today!_ (Feb. 2 2017 - TIME) 👋 🌙 
+_That's all for today!_ (Feb. 2 2017 - 9:45pm) 👋 🌙 
